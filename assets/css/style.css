@@ -1,0 +1,50 @@
+@font-face{
+    font-family: 'custom';
+    src:url('/assets/fonts/ElmsSans-Medium.ttf');
+}
+
+h1 {
+    font-family: 'custom';
+}
+.costom_row {
+    display: flex;                    /* make left and right inline */
+    justify-content: space-between;   /* push left to left, right to right */
+    align-items: center;              /* vertical alignment */
+    width: 100%;
+    padding: 0 20px;
+}
+.container-fluid{
+    background-color: aqua;
+}
+.main_header_div{
+    background-color: gainsboro;
+    display: flex;
+    justify-content: space-between;
+}
+.header_left_side{
+    display: flex;
+    align-items: center;
+    width: 30%;
+}
+.header_left_side img{
+    width: 50%;
+    height: 10%;
+}
+.page_title_div{
+    width: 150px;
+}
+
+.header_right_side{
+    width: 30%;
+    height: 15%;
+    display: flex;
+    justify-content: right;
+    align-content: center;
+}
+.header_right_side input{
+    cursor: text;
+    border-radius: 0.2rem;
+    margin-right: none;
+    outline: none;
+
+}
